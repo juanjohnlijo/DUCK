@@ -1,0 +1,10 @@
+DUCK
+Copyright 2026 Juan (@juan_jjl_)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The app statically links these third-party Rust crates (licence as declared by each crate):
+  serde, serde_core, serde_json, itoa   MIT OR Apache-2.0
+  memchr                                Unlicense OR MIT
+  zmij                                  MIT
+Build-time only (not shipped): serde_derive, proc-macro2, quote, syn, unicode-ident.

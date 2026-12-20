@@ -1,0 +1,21 @@
+# Build output
+/build/
+/dist/
+/core/target/
+
+# Generated during the icon build
+/app/AppIcon.iconset/
+
+# macOS
+.DS_Store
+*.dmg.sha256.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+xcuserdata/
+
+# Local tooling
+.claude/settings.local.json
+.env
